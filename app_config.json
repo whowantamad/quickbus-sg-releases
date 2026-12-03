@@ -1,5 +1,15 @@
 {
   "show_ads": true,
+  "show_tip_promo": true,
+  "tip_promos": [
+    { "emoji": "🧻", "title": "Chope dev's lunch? No tissue needed" },
+    { "emoji": "💸", "title": "Cheaper than ERP—support the dev" },
+    { "emoji": "🌧️", "title": "Zero surge, unlike rainy-day PHV" },
+    { "emoji": "🍜", "title": "Swee lah! Caught the bus? Tip makan" },
+    { "emoji": "🚌", "title": "Upper deck front row energy—tip!" },
+    { "emoji": "☕", "title": "Can or not? Sponsor one kopi-o kosong" },
+    { "emoji": "🚀", "title": "Steady pom pi pi—feed the solo dev" }
+  ],
   "latest_version": "1.0.83",
   "updated_at": "2026-12-03T03:49:00Z"
 }
