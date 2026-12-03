@@ -1,6 +1,6 @@
 # <img src="./icon.png" width="36" height="36" align="top" /> QuickBus SG — Android Releases
 
-**Latest Release:** `v1.0.39` (2026-11-11)
+**Latest Release:** `v1.0.80` (2026-12-02)
 
 Minimalist, high-speed Singapore Bus Arrival & Transit app powered by **LTA DataMall v3** and a complete bundled offline Singapore transit SQLite3 database (`5,211` bus stops and `604` bus routes).
 
@@ -8,39 +8,83 @@ Minimalist, high-speed Singapore Bus Arrival & Transit app powered by **LTA Data
 
 ## 📥 Download APK
 
-All builds are **Universal ARM APKs** (`arm64-v8a` + `armeabi-v7a`) compatible with Android 8.0+.
+All builds are **Universal ARM APKs** (`arm64-v8a` + `armeabi-v7a`) compatible with Android 8.0+. `.apk.gz` files are gzip-compressed (`gunzip` before installing).
 
 | Version | APK File | Date | Status |
 | :--- | :--- | :--- | :--- |
-| **`v1.0.39`** | [**`quickbus-sg-v1.0.39-arm-universal.apk`**](./quickbus-sg-v1.0.39-arm-universal.apk) | 2026-11-11 | **Latest** |
-| `v1.0.38` | [`quickbus-sg-v1.0.38-arm-universal.apk`](./quickbus-sg-v1.0.38-arm-universal.apk) | 2026-11-11 | Previous |
-| `v1.0.37` | [`quickbus-sg-v1.0.37-arm-universal.apk`](./quickbus-sg-v1.0.37-arm-universal.apk) | 2026-11-11 | Previous |
-| `v1.0.36` | [`quickbus-sg-v1.0.36-arm-universal.apk`](./quickbus-sg-v1.0.36-arm-universal.apk) | 2026-11-11 | Previous |
-| `v1.0.35` | [`quickbus-sg-v1.0.35-arm-universal.apk`](./quickbus-sg-v1.0.35-arm-universal.apk) | 2026-11-11 | Previous |
-| `v1.0.33` | [`quickbus-sg-v1.0.33-arm-universal.apk`](./quickbus-sg-v1.0.33-arm-universal.apk) | 2026-11-08 | Previous |
-| `v1.0.32` | [`quickbus-sg-v1.0.32-arm-universal.apk`](./quickbus-sg-v1.0.32-arm-universal.apk) | 2026-11-06 | Previous |
-| `v1.0.31` | [`quickbus-sg-v1.0.31-arm-universal.apk`](./quickbus-sg-v1.0.31-arm-universal.apk) | 2026-11-06 | Previous |
-| `v1.0.30` | [`quickbus-sg-v1.0.30-arm-universal.apk`](./quickbus-sg-v1.0.30-arm-universal.apk) | 2026-11-06 | Previous |
-| `v1.0.29` | [`quickbus-sg-v1.0.29-arm-universal.apk`](./quickbus-sg-v1.0.29-arm-universal.apk) | 2026-11-04 | Previous |
+| **`v1.0.80`** | [**`quickbus-sg-v1.0.80-arm-universal.apk.gz`**](./quickbus-sg-v1.0.80-arm-universal.apk.gz) | 2026-12-02 | **Latest** |
+| `v1.0.79` | [`quickbus-sg-v1.0.79-arm-universal.apk.gz`](./quickbus-sg-v1.0.79-arm-universal.apk.gz) | 2026-12-01 | Previous |
+| `v1.0.78` | [`quickbus-sg-v1.0.78-arm-universal.apk.gz`](./quickbus-sg-v1.0.78-arm-universal.apk.gz) | 2026-12-01 | Previous |
+| `v1.0.77` | [`quickbus-sg-v1.0.77-arm-universal.apk.gz`](./quickbus-sg-v1.0.77-arm-universal.apk.gz) | 2026-11-30 | Previous |
+| `v1.0.76` | [`quickbus-sg-v1.0.76-arm-universal.apk.gz`](./quickbus-sg-v1.0.76-arm-universal.apk.gz) | 2026-11-30 | Previous |
+| `v1.0.75` | [`quickbus-sg-v1.0.75-arm-universal.apk.gz`](./quickbus-sg-v1.0.75-arm-universal.apk.gz) | 2026-11-29 | Previous |
+| `v1.0.74` | [`quickbus-sg-v1.0.74-arm-universal.apk.gz`](./quickbus-sg-v1.0.74-arm-universal.apk.gz) | 2026-11-29 | Previous |
+| `v1.0.73` | [`quickbus-sg-v1.0.73-arm-universal.apk`](./quickbus-sg-v1.0.73-arm-universal.apk) | 2026-11-29 | Previous |
+| `v1.0.72` | [`quickbus-sg-v1.0.72-arm-universal.apk`](./quickbus-sg-v1.0.72-arm-universal.apk) | 2026-11-26 | Previous |
+| `v1.0.70` | [`quickbus-sg-v1.0.70-arm-universal.apk`](./quickbus-sg-v1.0.70-arm-universal.apk) | 2026-11-25 | Previous |
 
 ---
 
 ## ✨ App Features
 
+- **2D Spatial Radar & Offline Vector Map**: Ego-centric tactical radar with a bundled Singapore Protomaps offline vector map (`sg_map.pmtiles`), compass/course-up orientation, dynamic density-based zoom, and a 3-detent unified bottom sheet (`Nearby`, `Starred`, `Search`, and inline stop details).
+- **Road-Guided Live Bus Tracking**: Approaching buses snap to OSM road polylines with A* multi-turn routing, traffic-signal/roundabout/stop checkpoint dwells, and live ETA pacing.
 - **Live LTA Bus Arrivals (`1st`, `2nd`, `3rd` Bus)**: Real-time arrival countdowns (`Arr` / minutes), crowd load bars (`Seats Available`, `Standing Available`, `Limited Standing`), bus type icons (`Single Deck`, `Double Decker`, `Bendy`), and wheelchair (`WAB`) indicators.
 - **Tap Any Arrival Slot for Live Bus Location**: View estimated distance (`~350m away`, `~1.2 km away`), which stop along the route the incoming bus is currently near (`~3 stops away` or `At Interchange`), and exact arrival clock time.
 - **Dual-Loop `1st Visit` & `2nd Visit` Separation**: Services that visit an interchange or stop twice (`358`, `291`, `811`, `911`, etc.) display separate `1st Visit` and `2nd Visit` arrival cards and dedicated route tabs.
-- **Complete Offline Singapore Transit Database**: Built-in SQLite3 database covering all `5,211` stops and `604` routes with instant search by stop code, stop name, road name, or bus service number, plus official LTA First/Last Bus schedules and Peak/Off-Peak headway frequencies.
+- **Complete Offline Singapore Transit Database & OTA Updates**: Built-in SQLite3 database covering `5,211` stops and `604` routes with instant search by stop code, stop name, road name, or bus service number, official LTA First/Last Bus schedules, Peak/Off-Peak headways, and SHA-256 verified OTA `.db.gz` updates.
 - **Smart Route Timeline & Last-Bus Warnings**: Locks bidirectional routes to your current direction, badges the incoming `Next Bus` and `Here` stop, collapses passed stops (`Show N earlier stops`), and shows an amber `Last Bus HH:MM` warning when a service is near closing.
 - **Starred Stops, Custom Tags & Live Starred Bus Pills**: Star stops and individual bus services to see live arrival pills directly on the `Starred` tab; organize stops with custom names (`Home`, `Office`) and filter tags.
 - **Opposite Stop Quick-Switch (`↔`) & Routine-Aware Nearby**: One-tap jump to the opposite stop across the road, plus GPS nearby stops with routine-based fallback by weekday/weekend and time of day.
-- **Interactive Official MRT Map**: High-resolution pinch-to-zoom and double-tap-to-zoom Singapore Rail System map.
+- **Interactive Vector MRT Map & Route Planner**: Custom-painted Singapore MRT/LRT vector map with 3-level double-tap zoom, station search, and shortest-path `From` / `To` routing with transfer breakdowns.
+- **Live NEA Weather & Train Service Alerts**: Real-time NEA 2-hour & 24-hour regional weather forecasts in the app bar, plus global MRT disruption banners with a persistent notification bell.
 - **Customizable Experience**: Light/Dark/System themes, configurable auto-refresh intervals (`15s`, `30s`, `60s`, `Off`), and `Default` / `Large` / `Extra Large` text scaling.
 - **Voluntary Tip Jar**: Support independent app development directly from Settings with silent perpetual ad-free protection.
 
 ---
 
 ## 📋 Release Changelog
+
+### [1.0.80] - 2026-12-02
+- **Splash-Matched Startup Screen**: Aligned `StartupLoadingApp` with the Android 12+ system splash for a seamless cold-start transition.
+
+### [1.0.79] - 2026-12-01
+- **Animated Radar-Pulse Startup**: Added an animated radar-pulse startup loading screen while the offline transit database and preferences initialize.
+
+### [1.0.78] - 2026-12-01
+- **Stale-Poll Track Reset & Service Road Styling**: Reset radar bus tracks after device sleep or stale polls and dimmed HDB service roads on the radar map.
+
+### [1.0.77] - 2026-11-30
+- **OSM Traffic Signals & Roundabouts**: Imported OpenStreetMap traffic signals and roundabouts into `sg_transit.db` for more accurate bus checkpoint dwell timing.
+
+### [1.0.76] - 2026-11-30
+- **Turn Dwell & Slip-Lane Detection**: Enforced turn dwell on the final leg and added detection for chamfered slip-lane turns.
+
+### [1.0.75] - 2026-11-29
+- **OSM Route Polylines & A\* Routing**: Added OSM bus route polylines, A\* multi-turn waypoint routing, divided T-junction handling, and pinch-zoom optimizations.
+
+### [1.0.74] - 2026-11-29
+- **Offline OSM Vector Map & Gzipped Releases**: Bundled Singapore Protomaps vector tiles (`sg_map.pmtiles`) for the radar background and switched release builds to `.apk.gz`.
+
+### [1.0.73] - 2026-11-29
+- **UI Polish & MRT From/To Routing**: Standardized buttons, improved dark-mode contrast, added `From`/`To` MRT route planning, and added last-leg stop dwell.
+
+### [1.0.72] - 2026-11-26
+- **Live Last-Leg ETA Pacing**: Added speed-scaled lead, Singapore statutory bus speed caps, and a no-reverse guard on radar bus tracks.
+
+### [1.0.70] - 2026-11-25
+- **Interactive Vector MRT Map**: Replaced the static MRT map image with a custom-painted vector MRT map, station search, and route-planning bottom sheet.
+
+### [1.0.60–1.0.69] - 2026-11-20 to 2026-11-25
+- **Unified Radar Home Screen**: Merged Nearby, Starred, Search, and inline Stop Details (`SheetStopDetail`) into a 3-detent draggable sheet with NEA 2h/24h weather in the app bar.
+- **Road-Guided Bus Blips**: Added `RadarBusRouter` and `RadarBusPredictor` for road-snapped bus movement, animated HUD arrival strip, light/dark radar themes, and Developer Mode tuning.
+
+### [1.0.40–1.0.59] - 2026-11-12 to 2026-11-20
+- **LTA Road Polylines & Layer Popover**: Rendered 3-pass offline road casings, spotlight scope ring, tactical leader-line blip tags, and a Layers popover.
+- **Amenities & Commute Hardening**: Upgraded 24h bicycle parking and taxi stand caches, course-up/tilt-compensated compass heading, and implied-speed bus localization.
+
+### [1.0.34–1.0.39] - 2026-11-11
+- **Dynamic Radar Zoom & Unified GPS Pill**: Added density-based radar range scaling, double-tap zoom reset, severity-colored GPS status pill, and responsive bottom sheet snap points.
 
 ### [1.0.33] - 2026-11-08
 - **Clean Silent Arrivals UI**: Replaced noisy countdown and updating timers with a quiet 2px progress bar while refreshing, and an amber `Stale · Nm ago` badge only when data is at least 1 minute old.
