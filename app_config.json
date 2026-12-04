@@ -1,6 +1,6 @@
 {
-  "show_ads": true,
-  "show_tip_promo": true,
+  "show_ads": false,
+  "show_tip_promo": false,
   "tip_promos": [
     { "emoji": "🧻", "title": "Chope dev's lunch? No tissue needed" },
     { "emoji": "💸", "title": "Cheaper than ERP—support the dev" },
