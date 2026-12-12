@@ -11,6 +11,20 @@
     { "emoji": "🚀", "title": "Steady pom pi pi—feed the solo dev" }
   ],
   "latest_version": "1.0.83",
+  "radar_defaults": {
+    "targetEtaSec": 20,
+    "minLeadMeters": 80,
+    "maxLeadMeters": 250,
+    "busStopDwellSec": 8,
+    "rightTurnDwellSec": 8,
+    "leftTurnDwellSec": 5,
+    "crossroadDwellSec": 6,
+    "majorTJunctionDwellSec": 3,
+    "minorTJunctionDwellSec": 2,
+    "smartWaitMaxSec": 25,
+    "groupOverlappingBusPills": true,
+    "showBusHeadingPointer": true
+  },
   "updated_at": "2026-12-03T03:49:00Z"
 }
 
